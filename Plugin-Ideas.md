@@ -10,9 +10,15 @@ Allows users to request songs from multiple sources, including YouTube, Spotify,
 audio:
   sources:
     youtube:
-      enabled: true
+      # Tags for YouTube videos to be allowed to request
       allowedTags: [music, ]
-    spotify
+    spotify:
+      enabled: false
+      # The appkey file to use Spotify source
+      appKeyFile: 'spotify_appkey.key'
+    soundcloud:
+      # Tags for Soundcloud tracks to be allowed to request
+      allowedTags: [house, funk]
 ```
 
 ##### Commands
