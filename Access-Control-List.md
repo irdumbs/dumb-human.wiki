@@ -12,10 +12,16 @@ Setup permissions for groups of users for accessibility of commands.
 
     [
       {
-        "command": "duel",
+        "command": "*",
         "accessType": "EXECUTE",
         "role": "$everyone"
         "permission": "ALLOW"
+      },
+      {
+        "command": "mute",
+        "accessType": "EXECUTE",
+        "role": "$everyone"
+        "permission": "DENY"
       }
     ]
 
