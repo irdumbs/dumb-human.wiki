@@ -1,4 +1,4 @@
-Plugins lets you add extra functionality and features to your bot easily.
+Plugins lets you add extra functionality and features to your bot easily. You can use plugins to add your own commands, make mini-games and what your heart desires.
 
 ### Example
 
