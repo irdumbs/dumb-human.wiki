@@ -9,13 +9,22 @@ The core functionality of the bot doesn't do too much, but it is an extensible b
 
 ##### index.js
 
-    export default function (dh) {
-      dh
-        .command('hello [target]', 'Says hello to given target user')
-        .action(function (args, callback) {
-            this.say(this.issuer, 'says hello to', this.findUser(args.target))
-            callback()
-        })
-    }
+```js
+export default function (dh) {
+  dh
+    .command('hello [target]', 'Says hello to given target user')
+    .action(function (args, callback) {
+        this.say(this.issuer, 'says hello to', this.findUser(args.target))
+        callback()
+    })
 
-Plugins should export a function by default, which will be executed when the plugin is loaded.
+  dh
+    .match(/^@?dumb:? (.+)/i)
+    .action(function (args, callback) {
+      this.whisper(this.issuer, `I'm sorry, I only respond to ${this.name}`)
+      callback()
+    })
+}
+```
+
+Plugins should export a function. The `dh` argument is an instance of the bot. If you need extra utility functions to help you around, you can use the [`dh-util`](#) module.
