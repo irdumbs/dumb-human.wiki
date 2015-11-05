@@ -1,12 +1,13 @@
 Setup permissions for groups of users for accessibility of commands.
 
-##### Example groups
+## Groups
 
-- Everyone
-- Turbo
-- Subscriber
-- Moderator
-- Broadcaster
+- Everyone (`$everyone`) — All users within the channel
+- Turbo (`$turbo`) – Users with Twitch Turbo within the channel
+- Follower (`$follower`) — Followers of the channel
+- Subscriber (`$subscriber`) – Subscribers of the channel
+- Moderator (`$moderator`) – Moderators of the channel
+- Broadcaster (`$broadcaster`) – Broadcaster of the channel
 
 ##### Example ACL rules
 
