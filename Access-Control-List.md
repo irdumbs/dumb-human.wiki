@@ -1,4 +1,4 @@
-Setup permissions for groups of users for accessibility of commands.
+Define permissions for groups.
 
 ## Groups
 
