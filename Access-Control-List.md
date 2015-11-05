@@ -27,4 +27,4 @@ Setup permissions for groups of users for accessibility of commands.
 
 #### Default ACL for plugins
 
-Plugins can define default rules for its commands, which can be overwritten from the top level ACL configuration.
+Plugins can define default ACL rules, which can be overwritten from the top level ACL configuration.
